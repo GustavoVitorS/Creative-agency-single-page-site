@@ -1,21 +1,57 @@
-# Creative-agency-single-page-site-BR reponsive challange
-## Welcome! 👋
-## Another Frontend Mentor challenge completed, and translated into Brazilian Portugues.🔥
-## you can download and make the change you want to make the layout closer to the challenge.✔️
-![image](https://user-images.githubusercontent.com/94203956/192006418-01dbccc3-6e99-42a6-9768-6474eb345d1e.png)
-![image](https://user-images.githubusercontent.com/94203956/192006525-dee0f0c9-03b3-4297-9b9c-200b0860bd5d.png)
-![image](https://user-images.githubusercontent.com/94203956/192006611-edcf260c-7583-4e48-b7d4-17d236db473d.png)
-![image](https://user-images.githubusercontent.com/94203956/192006694-33d29581-4584-4fcf-bf43-f3787491feff.png)
-![image](https://user-images.githubusercontent.com/94203956/192006824-86173464-109a-428a-b02f-a362d187c426.png)
-![image](https://user-images.githubusercontent.com/94203956/192006878-69a34449-820d-478b-88d2-beaf51b083d0.png)
-![image](https://user-images.githubusercontent.com/94203956/192007011-7b835d1b-8815-42a9-a896-64cced1f388a.png) 📱
+<h1 align="center">Creative Agency Single Page Site — PT-BR</h1>
 
-![image](https://user-images.githubusercontent.com/94203956/192007186-757c5209-d2a7-41e4-b093-966267807be1.png)
-![image](https://user-images.githubusercontent.com/94203956/192007267-03096f6b-13ae-4837-88ea-f8c8ed37a9c7.png)
-![image](https://user-images.githubusercontent.com/94203956/192007351-e50a3d7d-5441-4191-8fe1-0d8039227817.png)
-![image](https://user-images.githubusercontent.com/94203956/192007449-33ef26b7-fb1d-4716-a8f2-f1d97a6b988e.png)
-![image](https://user-images.githubusercontent.com/94203956/192007511-6df1b76b-c00e-4e31-8364-efa073558707.png) 🖥️
+<p align="center"><strong>A creative studio website with a project slider and mobile navigation.</strong></p>
 
-## ⚠️ Note: The words "creative","design" and "web" were not translated because it would be strange
-## for more challenges go to https://www.frontendmentor.io/home
-## And soon there will be more challenges completed in Brazilian Portuguese.💪
+<p align="center">
+  <a href="https://gustavovitors.github.io/Creative-agency-single-page-site/">Live Demo</a> ·
+  <a href="https://github.com/GustavoVitorS/Creative-agency-single-page-site">Source Code</a> ·
+  <a href="https://www.frontendmentor.io/challenges/creative-agency-singlepage-site-Pq6V3I2RM">Frontend Mentor Challenge</a>
+</p>
+
+[![Creative Agency Single Page Site in Brazilian Portuguese on desktop and mobile](docs/creative-agency-single-page-site-showcase.png)](https://gustavovitors.github.io/Creative-agency-single-page-site/)
+
+## Overview
+
+The agency page moves from the introductory photograph to the studio’s design approach, a numbered process and selected work.
+
+## Features
+
+- Use the project arrows to browse the featured work.
+- Open the navigation on mobile and compare how the photography and text stack.
+
+## Built With
+
+**HTML** · **CSS** · **SCSS** · **JavaScript**
+
+## Live Demo
+
+[Open the live project](https://gustavovitors.github.io/Creative-agency-single-page-site/) · [View the source on GitHub](https://github.com/GustavoVitorS/Creative-agency-single-page-site)
+
+## Project Structure
+
+| Path | Purpose |
+| --- | --- |
+| `index.html` | Page markup in Brazilian Portuguese |
+| `styles/main.css` | Stylesheet loaded by the page |
+| `styles/main.scss` | Sass entry point |
+| `script.js` | Page interactions |
+| `assets/` | Visual assets |
+| `docs/creative-agency-single-page-site-showcase.png` | Desktop and mobile showcase |
+
+## Run Locally
+
+```bash
+git clone https://github.com/GustavoVitorS/Creative-agency-single-page-site.git
+cd Creative-agency-single-page-site
+```
+
+Open `index.html` in a browser. The stylesheet is already compiled.
+
+To change the styling, edit `styles/main.scss` or its imports and compile the result to `styles/main.css` with Sass.
+
+## Credits
+
+- Original design and challenge by [Frontend Mentor](https://www.frontendmentor.io/challenges/creative-agency-singlepage-site-Pq6V3I2RM).
+- Implementation and Brazilian Portuguese adaptation by [Gustavo Vitor de Souza](https://github.com/GustavoVitorS).
+
+[Explore the full PT-BR collection](https://github.com/GustavoVitorS/Frontend-mentor-challenges_PT-BR#challenge-34)
